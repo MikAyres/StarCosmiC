@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StarCosmiC - Além do Planeta Terra</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600&family=Inter:wght@200;300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css?v=2">
+    <!-- Favicon padrão (aba do navegador) -->
+    <link rel="icon" type="image/x-icon" href="Images/Favicon/favicon.ico">
+    <link rel="icon" type="image/png" sizes="96x96" href="Images/Favicon/favicon-96x96.png">
+    <link rel="icon" type="image/svg+xml" href="Images/Favicon/favicon.svg">
+
+    <!-- Apple Touch Icon (iPhone/iPad) -->
+    <link rel="apple-touch-icon" sizes="180x180" href="Images/Favicon/apple-touch-icon.png">
+
+    <!-- Android/Chrome -->
+    <link rel="icon" type="image/png" sizes="192x192" href="Images/Favicon/web-app-manifest-192x192.png">
+    <link rel="icon" type="image/png" sizes="512x512" href="Images/Favicon/web-app-manifest-512x512.png">
+
+    <!-- Manifest (para PWA) -->
+    <link rel="manifest" href="Images/Favicon/site.webmanifest">
+<base target="_blank">
+</head>
+<body>
+    <div class="stars-bg"></div>
+
+    <header>
+        <div class="header-container">
+        <!-- Logo -->
+        <a href="#" class="logo">
+            <div class="logo-icon">
+                <!-- Desktop: logo completa -->
+                <img src="Images/Logo-StarCosmiC.png" alt="StarCosmiC">
+                <!-- Mobile: só o ícone -->
+                <img src="Images/LogoMobile.png" alt="StarCosmiC" class="logo-mobile">
+            </div>
+        </a>
+
+        <!-- BOTÃO HAMBÚRGUER (novo) -->
+        <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+
+        <!-- Menu de navegação (agora escondido no mobile) -->
+        <nav id="mainNav">
+            <a href="Conteudo/Cosmologia.html"><button class="nav-btn">Cosmologia</button></a>
+            <a href="#"><button class="nav-btn">Sistema Solar</button></a>
+            <a href="Conteudo/Estrelas.html"><button class="nav-btn">Estrelas</button></a>
+            <button class="nav-btn">Galáxias</button>
+            <button class="nav-btn">Teorias</button>
+            <a href="Conteudo/Planetas.html"><button class="nav-btn">Planetas</button></a>
+            <a href="Conteudo/Esploracao.html"><button class="nav-btn">Exploração</button></a>
+        </nav>
+
+        <!-- Busca e avatar -->
+        <div class="search-container">
+            <div class="search-box">
+                <span class="search-icon">🔍</span>
+                <input type="text" placeholder="Pesquisar">
+            </div>
+            <a href="Pages/Login.html" class="login-link">
+                <div class="user-avatar">
+                    <img src="Images/Icone-login.png" alt="Icone-login" class="icon-login">
+                    <span class="login-text">Log In</span>
+                </div>
+            </a>
+        </div>
+    </div>
+
+    <!-- MENU MOBILE (aparece quando clica no hambúrguer) -->
+    <div id="mobileMenu" class="mobile-menu">
+         <a href="Conteudo/Cosmologia.html"><button class="nav-btn">Cosmologia</button></a>
+            <button class="nav-btn">Sistema Solar</button>
+            <a href="Conteudo/Estrelas.html"><button class="nav-btn">Estrelas</button></a>
+            <button class="nav-btn">Galáxias</button>
+            <button class="nav-btn">Teorias</button>
+            <a href="Conteudo/Planetas.html"><button class="nav-btn">Planetas</button></a>
+            <a href="Conteudo/Esploracao.html"><button class="nav-btn">Exploração</button></a>
+    </div>
+    </header>
+
+    <main>
+        <!-- Últimas Notícias -->
+        <div class="section-header">
+            <h2 class="section-title">Últimas Notícias</h2>
+            <a href="#" class="view-all">Ver tudo ></a>
+        </div>
+
+        <div class="news-grid fade-in">
+            <a href="Conteudo/Estrelas.html" class="linkar">
+            <article class="featured-news">
+                <img src="Images/Exoplaneta.png" alt="Exoplaneta">
+                <div class="featured-content">
+                    <span class="category-tag">Estrelas</span>
+                    <h3 class="featured-title">Explore as 10 estrelas mais próximas do nosso Sistema Solar</h3>
+                </div>
+            </article>
+        </a>
+                    <div class="side-news">
+    <!-- Card 1 - James Webb (grande) -->
+    <article class="news-card linkar">
+        <a href="Conteudo/Cosmologia.html"><img src="https://images.unsplash.com/photo-1462331940025-496dfbfc7564?w=800&q=80" alt="James Webb"></a>
+        <div class="news-card-content">
+            <span class="category-tag">Cosmologia</span>
+            <h3 class="news-card-title">
+                <a href="Conteudo/Cosmologia.html">
+                    Como o telescópio James Webb está mudando a astronomia
+                </a>
+            </h3>
+        </div>
+    </article>
+
+    <!-- Grid dos dois cards menores -->
+    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 15px;">
+
+        <!-- Card 2 - Exploração -->
+        <article class="news-card small linkar">
+            <a href="Conteudo/Esploracao.html"><img src="Images/Exploração Espacial.jpg" alt="Exploração"></a>
+            <div class="news-card-content">
+                <span class="category-tag">Exploração Espacial</span>
+                <h3 class="news-card-title" style="font-size: 16px;">
+                    <a href="Conteudo/Esploracao.html">
+                        Módulo japonês perde contato momentos antes do pouso
+                    </a>
+                </h3>
+            </div>
+        </article>
+
+        <!-- Card 3 - Exoplanetas -->
+        <article class="news-card small linkar">
+            <a href="Conteudo/Planetas.html"><img src="Images/exoplaneta-agua.webp" alt="Exoplanetas"></a>
+            <div class="news-card-content">
+                <span class="category-tag">Planetas</span>
+                <h3 class="news-card-title" style="font-size: 16px;">
+                    <a href="Conteudo/Planetas.html">
+                        Como observar exoplanetas do seu quintal
+                    </a>
+                </h3>
+            </div>
+        </article>
+
+    </div>  <!-- fecha o grid -->
+</div>  <!-- fecha o side-news -->
+</div>
+        <!-- Fotos Astronômicas -->
+        <div class="section-header">
+            <h2 class="section-title">Fotos Astronômicas</h2>
+            <a href="Pages/GaleriaAstronomica.html" class="view-all">Ver todas ></a>
+        </div>
+
+        <div class="photos-grid fade-in">
+
+
+            <div class="photo-card">
+                <a href="Conteudo/Smacs.html" class="link-sem-sub">
+                    <img src="Images/SMACS0723.png" alt="SMACS 0723">
+                <div class="photo-caption">
+                    <p>O rico aglomerado de galáxias SMACS 0723 aparece nesta imagem composta, obtida pelo James Webb ao longo de 12,5 horas. É a visão infravermelha mais profunda já alcançada desta pequena região do universo.</p>
+                    <a href="Conteudo/Smacs.html" class="photo-link">clique aqui para saber mais</a>
+                    <p style="margin-top: 10px; font-size: 13px; opacity: 0.7;"><strong>NASA, ESA, CSA e STScI</strong></p>
+                </div>
+                </a>
+            </div>
+
+            <div class="photo-card">
+                 <a href="Conteudo/Pilares.html" class="link-sem-sub">
+                <img src="Images/Pilares.png" alt="Pilares da Criação">
+                <div class="photo-caption">
+                    <p>O Telescópio Espacial James Webb capturou uma imagem altamente detalhada dos Pilares da Criação, uma estrutura astronômica formada por nuvens de gás e poeira a 6,5 mil anos-luz de distância da Terra.</p>
+                    <a href="Conteudo/Pilares.html" class="photo-link">clique aqui para saber mais</a>
+                    <p style="margin-top: 10px; font-size: 13px; opacity: 0.7;"><strong>NASA, ESA, CSA e STScI</strong></p>
+                </div>
+            </div>
+            </a>
+        </div>
+
+        <!-- Cientistas -->
+        <div class="section-header">
+            <h2 class="section-title">Principais Cientistas, Astrônomos, Cosmólogos e Físicos</h2>
+            <a href="Pages/Cientistas.html" class="view-all">Ver todos ></a>
+        </div>
+
+        <div class="scientists-section fade-in">
+
+            <a href="Biografias/Newton.html" class="link-sem-sub">
+            <article class="scientist-card">
+                <div class="scientist-image">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/3/3b/Portrait_of_Sir_Isaac_Newton%2C_1689.jpg" alt="Isaac Newton">
+                </div>
+                <div class="scientist-info">
+                    <h3 class="scientist-name">Isaac Newton</h3>
+                    <p class="scientist-bio">
+                        Sir Isaac Newton foi um matemático, físico, astrônomo, alquimista e teólogo inglês, considerado um dos maiores gênios da história da humanidade. Formulou as três leis do movimento e a lei da gravitação universal, revolucionando a física clássica. Inventou o cálculo infinitesimal independentemente de Leibniz e construiu o primeiro telescópio refletor funcional. Sua obra "Philosophiæ Naturalis Principia Mathematica" (1687) é um dos livros mais importantes da ciência. Foi presidente da Royal Society e mestre da Casa da Moeda. Newton estabeleceu as bases da mecânica clássica que dominaria a física por mais de dois séculos, até a chegada da relatividade de Einstein.
+                    </p>
+                    <a href="Biografias/Newton.html" class="scientist-link">clique aqui para saber mais</a>
+                </div>
+            </article>
+            </a>
+
+
+            <a href="Biografias/StephenHawking.html" class="link-sem-sub">
+            <article class="scientist-card">
+                <div class="scientist-image">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/e/eb/Stephen_Hawking.StarChild.jpg" alt="Stephen Hawking">
+                </div>
+                <div class="scientist-info">
+                    <h3 class="scientist-name">Stephen Hawking</h3>
+                    <p class="scientist-bio">
+                        Foi um professor lucasiano por trinta anos na Universidade de Cambridge - uma das mais prestigiosas cátedras de matemática do mundo, já ocupada por Isaac Newton -, exerceu o cargo de diretor de pesquisa do Departamento de Matemática Aplicada e Física Teórica e fundou o Centro de Cosmologia Teórica da Instituição. Considerado um dos físicos mais importantes da história, recebeu inúmeros prêmios e honrarias, incluindo a Medalha Presidencial da Liberdade, a maior condecoração civil dos Estados Unidos. Além de "Uma Breve História do Tempo", seus livros para o público geral são: O universo numa casca de noz, Buracos negros e a autobiografia Minha breve história. Hawking morreu em 2018, aos 76 anos, em Cambridge.
+                    </p>
+                    <a href="Biografias/Stephen Hawking.html" class="scientist-link">clique aqui para saber mais</a>
+                </div>
+            </article>
+            </a>
+
+            <a href="Biografias/CarlSagan.html" class="link-sem-sub">
+            <article class="scientist-card">
+                <div class="scientist-image">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/b/be/Carl_Sagan_Planetary_Society.JPG" alt="Carl Sagan">
+                </div>
+                <div class="scientist-info">
+                    <h3 class="scientist-name">Carl Sagan</h3>
+                    <p class="scientist-bio">
+                        Carl Edward Sagan foi um cientista planetário, astrônomo, astrobiólogo, astrofísico, escritor, divulgador científico e ativista norte-americano. Foi durante a vida um grande defensor do ceticismo e do uso do método científico. Promoveu a busca por inteligência extraterrestre através do projeto SETI e instituiu o envio de mensagens a bordo de sondas espaciais, destinadas a informar possíveis civilizações extraterrestres sobre a existência humana. Sagan é conhecido por seus livros de divulgação científica e pela premiada série televisiva de 1980 Cosmos: Uma Viagem Pessoal, que ele mesmo narrou e coescreveu.
+                    </p>
+                    <a href="Biografias/CarlSagan.html" class="scientist-link">clique aqui para saber mais</a>
+                </div>
+            </article>
+            </a>
+
+            <a href="Biografias/Tyson.html" class="link-sem-sub">
+            <article class="scientist-card">
+                <div class="scientist-image">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/f/f7/Tyson_-_Apollo_40th_anniversary_2009.jpg" alt="Neil deGrasse Tyson">
+                </div>
+                <div class="scientist-info">
+                    <h3 class="scientist-name">Neil deGrasse Tyson</h3>
+                    <p class="scientist-bio">
+                        Tyson investiga formação e evolução estelar, como também cosmologia e astronomia. Já ocupou vários cargos em instituições como a Universidade de Maryland, Universidade de Princeton, o Museu Americano de História Natural e o Planetário Hayden. É autor de vários livros sobre astronomia como "Astrofísica para apressados", "Morte no buraco negro", "Origens" entre outras obras. Já escreveu e divulgou amplamente os seus pontos de vista sobre a religião, espiritualidade e a espiritualidade da ciência, incluindo as dissertações The Perimeter of Ignorance e Holy Wars que apareceram na revista Natural History e no workshop Beyond Belief de 2006. Tyson colaborou com o biólogo evolucionista em palestras sobre religião e ciência.
+                    </p>
+                    <a href="Biografias/Tyson.html" class="scientist-link">clique aqui para saber mais</a>
+                </div>
+            </article>
+            </a>
+        </div>
+
+        <!-- ESPECIAL: Mulheres Brasileiras na Ciência Global -->
+        <div class="section-header">
+            <h2 class="section-title">Mulheres Brasileiras na Ciência Global</h2>
+            <a href="Pages/MulheresNaCiencia.html" class="view-all">Conhecer o especial ></a>
+        </div>
+
+        <div class="scientists-section fade-in">
+
+            <a href="Pages/MulheresNaCiencia.html" class="link-sem-sub">
+            <article class="scientist-card">
+                <div class="scientist-image">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/d/d3/Jaqueline_Goes_-_Pr%C3%AAmio_Mulheres_na_Ci%C3%AAncia.jpg" alt="Jaqueline Goes de Jesus">
+                </div>
+                <div class="scientist-info">
+                    <h3 class="scientist-name">Jaqueline Goes de Jesus</h3>
+                    <p class="scientist-bio">
+                        Baiana de Ituberá, liderou a equipe que sequenciou o primeiro genoma do SARS-CoV-2 no Brasil, apenas dois dias
+                        após o primeiro caso confirmado. Doutora pela USP, tornou-se símbolo da nova geração de cientistas brasileiras
+                        no mundo. O especial "Mulheres Brasileiras na Ciência Global" celebra trajetórias como a dela: de Johanna
+                        Döbereiner, que revolucionou a agricultura tropical, a Lélia Gonzalez, pioneira nos estudos de raça e gênero,
+                        passando por Sônia Guimarães, Suzana Herculano-Houzel e Margareth Dalcolmo — seis mulheres que provam que a
+                        ciência brasileira também é feita por mulheres, e que o mundo inteiro reconhece isso.
+                    </p>
+                    <a href="Pages/MulheresNaCiencia.html" class="scientist-link">clique aqui para conhecer o especial completo</a>
+                </div>
+            </article>
+            </a>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo">
+                Star
+                <span>CosmiC</span>
+            </div>
+
+            <div class="footer-links">
+                <a href="Pages/Sobre.html">Sobre nós</a>
+                <a href="#">Contato</a>
+                <a href="#">Termos de uso</a>
+                <a href="#">Política de privacidade</a>
+                <a href="#">Política de Copyright</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Animação suave ao rolar
+        document.addEventListener('DOMContentLoaded', () => {
+            const observerOptions = {
+                threshold: 0.1,
+                rootMargin: '0px 0px -50px 0px'
+            };
+
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.style.opacity = '1';
+                        entry.target.style.transform = 'translateY(0)';
+                    }
+                });
+            }, observerOptions);
+
+            document.querySelectorAll('.scientist-card, .photo-card, .news-card').forEach(el => {
+                el.style.opacity = '0';
+                el.style.transform = 'translateY(30px)';
+                el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+                observer.observe(el);
+            });
+        });
+
+        // Efeito de brilho no header ao rolar
+        let lastScroll = 0;
+        window.addEventListener('scroll', () => {
+            const header = document.querySelector('header');
+            const currentScroll = window.pageYOffset;
+
+            if (currentScroll > 100) {
+                header.style.boxShadow = '0 4px 30px rgba(0,100,255,0.1)';
+            } else {
+                header.style.boxShadow = 'none';
+            }
+
+            lastScroll = currentScroll;
+        });
+
+
+    function toggleMenu() {
+        const menu = document.getElementById('mobileMenu');
+        menu.classList.toggle('active');
+    }
+
+    </script>
+</body>
+</html>
