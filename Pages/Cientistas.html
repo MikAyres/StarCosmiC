@@ -41,7 +41,7 @@
             height: 100%;
             pointer-events: none;
             z-index: 0;
-            background: 
+            background:
                 radial-gradient(ellipse at top, rgba(74, 144, 226, 0.1) 0%, transparent 50%),
                 radial-gradient(ellipse at bottom right, rgba(212, 175, 55, 0.05) 0%, transparent 40%);
         }
@@ -54,7 +54,7 @@
             height: 100%;
             pointer-events: none;
             z-index: 0;
-            background-image: 
+            background-image:
                 radial-gradient(2px 2px at 20px 30px, rgba(255,255,255,0.8), transparent),
                 radial-gradient(2px 2px at 40px 70px, rgba(255,255,255,0.6), transparent),
                 radial-gradient(1px 1px at 90px 40px, rgba(255,255,255,0.9), transparent),
@@ -121,11 +121,11 @@
             transition: opacity 0.3s ease;
         }
 
-        .logo-desktop { 
+        .logo-desktop {
             opacity: 1;
             z-index: 2;
         }
-        .logo-mobile { 
+        .logo-mobile {
             opacity: 0;
             z-index: 1;
         }
@@ -135,11 +135,11 @@
                 width: 47px;
                 height: 47px;
             }
-            
-            .logo-desktop { 
+
+            .logo-desktop {
                 opacity: 0;
             }
-            .logo-mobile { 
+            .logo-mobile {
                 opacity: 1;
             }
         }
@@ -436,6 +436,26 @@
             transform: translateX(0);
         }
 
+        /* BOTÃO DO ESPECIAL */
+        .btn-especial {
+            display: inline-block;
+            color: var(--accent-gold);
+            text-decoration: none;
+            font-size: 13px;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            border: 1px solid rgba(212, 175, 55, 0.4);
+            padding: 12px 30px;
+            border-radius: 30px;
+            transition: all 0.3s;
+        }
+
+        .btn-especial:hover {
+            background: rgba(212, 175, 55, 0.1);
+            border-color: var(--accent-gold);
+            box-shadow: 0 0 20px rgba(212, 175, 55, 0.2);
+        }
+
         /* Context Menu */
         .context-menu {
             position: fixed;
@@ -531,6 +551,7 @@
         }
 
     </style>
+<base target="_blank">
 </head>
 <body>
     <div class="cosmic-bg"></div>
@@ -575,7 +596,7 @@
         </div>
 
         <div class="scientists-grid" id="scientistsGrid">
-            
+
             <!-- Galileu Galilei -->
             <a href="../Biografias/GalileuGalilei.html" class="scientist-card fade-up" data-id="galileu" data-name="Galileu Galilei">
                 <img src="https://upload.wikimedia.org/wikipedia/commons/d/d4/Justus_Sustermans_-_Portrait_of_Galileo_Galilei%2C_1636.jpg" alt="Galileu Galilei" class="card-image">
@@ -716,6 +737,202 @@
                 <div class="card-arrow">→</div>
             </a>
         </div>
+
+        <!-- ESPECIAL: MULHERES BRASILEIRAS NA CIÊNCIA GLOBAL -->
+        <div class="page-header" style="margin-top: 70px;">
+            <span class="page-label">Especial StarCosmiC</span>
+            <h1 style="font-size: 30px;">Mulheres Brasileiras na Ciência Global</h1>
+            <p class="page-subtitle">
+                Seis trajetórias que provam que a ciência brasileira também é feita por mulheres — e que o mundo inteiro reconhece isso
+            </p>
+        </div>
+
+        <div class="scientists-grid" id="mulheresGrid">
+
+            <!-- Johanna Döbereiner -->
+            <a href="MulheresNaCiencia.html" class="scientist-card fade-up">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/b/b0/Johanna-D%C3%B6bereiner.jpg" alt="Johanna Döbereiner" class="card-image">
+                <div class="card-content">
+                    <div class="card-era">1924 – 2000</div>
+                    <h2 class="card-name">Johanna Döbereiner</h2>
+                    <p class="card-subtitle">"A agrônoma que ensinou o campo brasileiro a produzir o próprio nitrogênio"</p>
+                    <p class="card-description">
+                        Nascida na Tchecoslováquia e naturalizada brasileira, revolucionou a agricultura tropical ao descobrir como
+                        bactérias do gênero Azospirillum fixam nitrogênio no solo. Sua pesquisa na Embrapa tornou o Brasil referência
+                        mundial em fertilidade biológica e abriu caminho para uma agricultura mais barata e sustentável.
+                    </p>
+                    <div class="card-stats">
+                        <div class="card-stat">
+                            <div class="card-stat-label">Nascimento</div>
+                            <div class="card-stat-value">1924</div>
+                        </div>
+                        <div class="card-stat">
+                            <div class="card-stat-label">Área</div>
+                            <div class="card-stat-value">Agronomia</div>
+                        </div>
+                        <div class="card-stat">
+                            <div class="card-stat-label">Marca</div>
+                            <div class="card-stat-value">Fixação de N₂</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="card-arrow">→</div>
+            </a>
+
+            <!-- Lélia Gonzalez -->
+            <a href="MulheresNaCiencia.html" class="scientist-card fade-up">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/4/44/L%C3%A9lia_Gonzalez_by_Cezar_Loureiro.jpg" alt="Lélia Gonzalez" class="card-image">
+                <div class="card-content">
+                    <div class="card-era">1935 – 1994</div>
+                    <h2 class="card-name">Lélia Gonzalez</h2>
+                    <p class="card-subtitle">"A intelectual que colocou raça e gênero no centro da ciência brasileira"</p>
+                    <p class="card-description">
+                        Antropóloga, historiadora e filósofa, foi pioneira nos estudos sobre mulheres negras no Brasil e criadora do
+                        conceito de "Amefricanidade". Ativista dos direitos humanos, deixou uma obra que atravessa fronteiras e segue
+                        influenciando o pensamento social, acadêmico e político em todo o mundo.
+                    </p>
+                    <div class="card-stats">
+                        <div class="card-stat">
+                            <div class="card-stat-label">Nascimento</div>
+                            <div class="card-stat-value">1935</div>
+                        </div>
+                        <div class="card-stat">
+                            <div class="card-stat-label">Área</div>
+                            <div class="card-stat-value">Antropologia</div>
+                        </div>
+                        <div class="card-stat">
+                            <div class="card-stat-label">Marca</div>
+                            <div class="card-stat-value">Amefricanidade</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="card-arrow">→</div>
+            </a>
+
+            <!-- Sônia Guimarães -->
+            <a href="MulheresNaCiencia.html" class="scientist-card fade-up">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/6/68/Prof_Sonia_Guimar%C3%A3es_%28cropped%29.jpg" alt="Sônia Guimarães" class="card-image">
+                <div class="card-content">
+                    <div class="card-era">1957 –</div>
+                    <h2 class="card-name">Sônia Guimarães</h2>
+                    <p class="card-subtitle">"A física que abriu caminho no coração do ITA"</p>
+                    <p class="card-description">
+                        Primeira mulher negra a conquistar o doutorado e a cadeira de professora titular no Instituto Tecnológico de
+                        Aeronáutica, dedica-se à pesquisa de materiais semicondutores. É referência internacional na formação de novas
+                        gerações de físicas e físicos negros.
+                    </p>
+                    <div class="card-stats">
+                        <div class="card-stat">
+                            <div class="card-stat-label">Nascimento</div>
+                            <div class="card-stat-value">1957</div>
+                        </div>
+                        <div class="card-stat">
+                            <div class="card-stat-label">Área</div>
+                            <div class="card-stat-value">Física</div>
+                        </div>
+                        <div class="card-stat">
+                            <div class="card-stat-label">Marca</div>
+                            <div class="card-stat-value">Semicondutores</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="card-arrow">→</div>
+            </a>
+
+            <!-- Suzana Herculano-Houzel -->
+            <a href="MulheresNaCiencia.html" class="scientist-card fade-up">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/f/ff/Suzana_Herculano-Houzel_no_Fronteiras_do_Pensamento_Porto_Alegre_2015_%2821194870393%29.jpg" alt="Suzana Herculano-Houzel" class="card-image">
+                <div class="card-content">
+                    <div class="card-era">1966 –</div>
+                    <h2 class="card-name">Suzana Herculano-Houzel</h2>
+                    <p class="card-subtitle">"A neurocientista que contou os neurônios do cérebro humano"</p>
+                    <p class="card-description">
+                        Criadora do método do fracionador isotrópico, mostrou que o cérebro humano tem cerca de 86 bilhões de neurônios.
+                        Doutora nos Estados Unidos, dividiu-se entre a UFRJ e a Universidade Vanderbilt e tornou a neurociência
+                        acessível ao grande público com seus livros.
+                    </p>
+                    <div class="card-stats">
+                        <div class="card-stat">
+                            <div class="card-stat-label">Nascimento</div>
+                            <div class="card-stat-value">1966</div>
+                        </div>
+                        <div class="card-stat">
+                            <div class="card-stat-label">Área</div>
+                            <div class="card-stat-value">Neurociência</div>
+                        </div>
+                        <div class="card-stat">
+                            <div class="card-stat-label">Marca</div>
+                            <div class="card-stat-value">86 bi de neurônios</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="card-arrow">→</div>
+            </a>
+
+            <!-- Margareth Dalcolmo -->
+            <a href="MulheresNaCiencia.html" class="scientist-card fade-up">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/3/3c/Margareth_Dalcolmo_-_Sess%C3%A3o_Especial_-_125_anos_Fiocruz_%2854790964222%29_%28cropped%29.jpg" alt="Margareth Dalcolmo" class="card-image">
+                <div class="card-content">
+                    <div class="card-era">Fiocruz</div>
+                    <h2 class="card-name">Margareth Dalcolmo</h2>
+                    <p class="card-subtitle">"A médica que dedica a vida à luta contra a tuberculose"</p>
+                    <p class="card-description">
+                        Pneumologista e pesquisadora titular da Fundação Oswaldo Cruz, é referência mundial no estudo da tuberculose
+                        e das doenças respiratórias. Liderou pesquisas essenciais em saúde pública e tornou-se uma das vozes mais
+                        respeitadas da ciência brasileira.
+                    </p>
+                    <div class="card-stats">
+                        <div class="card-stat">
+                            <div class="card-stat-label">Instituição</div>
+                            <div class="card-stat-value">Fiocruz</div>
+                        </div>
+                        <div class="card-stat">
+                            <div class="card-stat-label">Área</div>
+                            <div class="card-stat-value">Pneumologia</div>
+                        </div>
+                        <div class="card-stat">
+                            <div class="card-stat-label">Marca</div>
+                            <div class="card-stat-value">Tuberculose</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="card-arrow">→</div>
+            </a>
+
+            <!-- Jaqueline Goes de Jesus -->
+            <a href="MulheresNaCiencia.html" class="scientist-card fade-up">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/d/d3/Jaqueline_Goes_-_Pr%C3%AAmio_Mulheres_na_Ci%C3%AAncia.jpg" alt="Jaqueline Goes de Jesus" class="card-image">
+                <div class="card-content">
+                    <div class="card-era">1989 –</div>
+                    <h2 class="card-name">Jaqueline Goes de Jesus</h2>
+                    <p class="card-subtitle">"A geneticista que decifrou o coronavírus em 48 horas"</p>
+                    <p class="card-description">
+                        Baiana de Ituberá, liderou a equipe que sequenciou o primeiro genoma do SARS-CoV-2 no Brasil, apenas dois dias
+                        após o primeiro caso confirmado. Doutora pela USP, tornou-se símbolo da nova geração de cientistas
+                        brasileiras no mundo.
+                    </p>
+                    <div class="card-stats">
+                        <div class="card-stat">
+                            <div class="card-stat-label">Nascimento</div>
+                            <div class="card-stat-value">1989</div>
+                        </div>
+                        <div class="card-stat">
+                            <div class="card-stat-label">Área</div>
+                            <div class="card-stat-value">Genética</div>
+                        </div>
+                        <div class="card-stat">
+                            <div class="card-stat-label">Marca</div>
+                            <div class="card-stat-value">Genoma SARS-CoV-2</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="card-arrow">→</div>
+            </a>
+        </div>
+
+        <div style="text-align: center; margin-bottom: 50px;">
+            <a href="MulheresNaCiencia.html" class="btn-especial">Conhecer o especial completo →</a>
+        </div>
     </main>
 
     <footer>
@@ -735,20 +952,20 @@
         const menuText = document.getElementById('menuText');
         const favoritesTab = document.getElementById('favoritesTab');
         const favoritesCount = document.getElementById('favoritesCount');
-        const cards = document.querySelectorAll('.scientist-card');
+        const cards = document.querySelectorAll('#scientistsGrid .scientist-card');
 
         // Atualizar UI de favoritos
         function updateFavoritesUI() {
             // Atualizar contador
             favoritesCount.textContent = favorites.length;
-            
+
             // Mostrar/esconder aba
             if (favorites.length > 0) {
                 favoritesTab.classList.add('visible');
             } else {
                 favoritesTab.classList.remove('visible');
             }
-            
+
             // Atualizar cards
             cards.forEach(card => {
                 const id = card.dataset.id;
@@ -778,7 +995,7 @@
             currentCard = card;
             const id = card.dataset.id;
             const isFavorited = favorites.includes(id);
-            
+
             // Configurar menu
             if (isFavorited) {
                 menuIcon.textContent = '❌';
@@ -791,11 +1008,11 @@
                 menuItem.classList.remove('remove-icon');
                 menuItem.classList.add('star-icon');
             }
-            
+
             // Posicionar menu
             const x = e.clientX || e.touches[0].clientX;
             const y = e.clientY || e.touches[0].clientY;
-            
+
             contextMenu.style.left = x + 'px';
             contextMenu.style.top = y + 'px';
             contextMenu.classList.add('visible');
@@ -822,11 +1039,11 @@
                     showContextMenu(e, card);
                 }, 800); // 800ms para long press
             });
-            
+
             card.addEventListener('touchend', () => {
                 clearTimeout(longPressTimer);
             });
-            
+
             card.addEventListener('touchmove', () => {
                 clearTimeout(longPressTimer);
             });

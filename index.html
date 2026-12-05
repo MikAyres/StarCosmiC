@@ -22,10 +22,11 @@
 
     <!-- Manifest (para PWA) -->
     <link rel="manifest" href="Images/Favicon/site.webmanifest">
+<base target="_blank">
 </head>
 <body>
     <div class="stars-bg"></div>
-    
+
     <header>
         <div class="header-container">
         <!-- Logo -->
@@ -37,10 +38,10 @@
                 <img src="Images/LogoMobile.png" alt="StarCosmiC" class="logo-mobile">
             </div>
         </a>
-        
+
         <!-- BOTÃO HAMBÚRGUER (novo) -->
         <button class="menu-toggle" onclick="toggleMenu()">☰</button>
-        
+
         <!-- Menu de navegação (agora escondido no mobile) -->
         <nav id="mainNav">
             <a href="Conteudo/Cosmologia.html"><button class="nav-btn">Cosmologia</button></a>
@@ -51,7 +52,7 @@
             <a href="Conteudo/Planetas.html"><button class="nav-btn">Planetas</button></a>
             <a href="Conteudo/Esploracao.html"><button class="nav-btn">Exploração</button></a>
         </nav>
-        
+
         <!-- Busca e avatar -->
         <div class="search-container">
             <div class="search-box">
@@ -66,7 +67,7 @@
             </a>
         </div>
     </div>
-    
+
     <!-- MENU MOBILE (aparece quando clica no hambúrguer) -->
     <div id="mobileMenu" class="mobile-menu">
          <a href="Conteudo/Cosmologia.html"><button class="nav-btn">Cosmologia</button></a>
@@ -85,7 +86,7 @@
             <h2 class="section-title">Últimas Notícias</h2>
             <a href="#" class="view-all">Ver tudo ></a>
         </div>
-        
+
         <div class="news-grid fade-in">
             <a href="Conteudo/Estrelas.html" class="linkar">
             <article class="featured-news">
@@ -109,10 +110,10 @@
             </h3>
         </div>
     </article>
-    
+
     <!-- Grid dos dois cards menores -->
     <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 15px;">
-        
+
         <!-- Card 2 - Exploração -->
         <article class="news-card small linkar">
             <a href="Conteudo/Esploracao.html"><img src="Images/Exploração Espacial.jpg" alt="Exploração"></a>
@@ -125,7 +126,7 @@
                 </h3>
             </div>
         </article>
-        
+
         <!-- Card 3 - Exoplanetas -->
         <article class="news-card small linkar">
             <a href="Conteudo/Planetas.html"><img src="Images/exoplaneta-agua.webp" alt="Exoplanetas"></a>
@@ -138,7 +139,7 @@
                 </h3>
             </div>
         </article>
-        
+
     </div>  <!-- fecha o grid -->
 </div>  <!-- fecha o side-news -->
 </div>
@@ -147,7 +148,7 @@
             <h2 class="section-title">Fotos Astronômicas</h2>
             <a href="Pages/GaleriaAstronomica.html" class="view-all">Ver todas ></a>
         </div>
-        
+
         <div class="photos-grid fade-in">
 
 
@@ -161,7 +162,7 @@
                 </div>
                 </a>
             </div>
-            
+
             <div class="photo-card">
                  <a href="Conteudo/Pilares.html" class="link-sem-sub">
                 <img src="Images/Pilares.png" alt="Pilares da Criação">
@@ -181,7 +182,7 @@
         </div>
 
         <div class="scientists-section fade-in">
-            
+
             <a href="Biografias/Newton.html" class="link-sem-sub">
             <article class="scientist-card">
                 <div class="scientist-image">
@@ -212,7 +213,7 @@
                 </div>
             </article>
             </a>
-            
+
             <a href="Biografias/CarlSagan.html" class="link-sem-sub">
             <article class="scientist-card">
                 <div class="scientist-image">
@@ -227,7 +228,7 @@
                 </div>
             </article>
             </a>
-            
+
             <a href="Biografias/Tyson.html" class="link-sem-sub">
             <article class="scientist-card">
                 <div class="scientist-image">
@@ -243,6 +244,35 @@
             </article>
             </a>
         </div>
+
+        <!-- ESPECIAL: Mulheres Brasileiras na Ciência Global -->
+        <div class="section-header">
+            <h2 class="section-title">Mulheres Brasileiras na Ciência Global</h2>
+            <a href="Pages/MulheresNaCiencia.html" class="view-all">Conhecer o especial ></a>
+        </div>
+
+        <div class="scientists-section fade-in">
+
+            <a href="Pages/MulheresNaCiencia.html" class="link-sem-sub">
+            <article class="scientist-card">
+                <div class="scientist-image">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/d/d3/Jaqueline_Goes_-_Pr%C3%AAmio_Mulheres_na_Ci%C3%AAncia.jpg" alt="Jaqueline Goes de Jesus">
+                </div>
+                <div class="scientist-info">
+                    <h3 class="scientist-name">Jaqueline Goes de Jesus</h3>
+                    <p class="scientist-bio">
+                        Baiana de Ituberá, liderou a equipe que sequenciou o primeiro genoma do SARS-CoV-2 no Brasil, apenas dois dias
+                        após o primeiro caso confirmado. Doutora pela USP, tornou-se símbolo da nova geração de cientistas brasileiras
+                        no mundo. O especial "Mulheres Brasileiras na Ciência Global" celebra trajetórias como a dela: de Johanna
+                        Döbereiner, que revolucionou a agricultura tropical, a Lélia Gonzalez, pioneira nos estudos de raça e gênero,
+                        passando por Sônia Guimarães, Suzana Herculano-Houzel e Margareth Dalcolmo — seis mulheres que provam que a
+                        ciência brasileira também é feita por mulheres, e que o mundo inteiro reconhece isso.
+                    </p>
+                    <a href="Pages/MulheresNaCiencia.html" class="scientist-link">clique aqui para conhecer o especial completo</a>
+                </div>
+            </article>
+            </a>
+        </div>
     </main>
 
     <footer>
@@ -251,7 +281,7 @@
                 Star
                 <span>CosmiC</span>
             </div>
-            
+
             <div class="footer-links">
                 <a href="Pages/Sobre.html">Sobre nós</a>
                 <a href="#">Contato</a>
@@ -292,17 +322,17 @@
         window.addEventListener('scroll', () => {
             const header = document.querySelector('header');
             const currentScroll = window.pageYOffset;
-            
+
             if (currentScroll > 100) {
                 header.style.boxShadow = '0 4px 30px rgba(0,100,255,0.1)';
             } else {
                 header.style.boxShadow = 'none';
             }
-            
+
             lastScroll = currentScroll;
         });
 
-        
+
     function toggleMenu() {
         const menu = document.getElementById('mobileMenu');
         menu.classList.toggle('active');

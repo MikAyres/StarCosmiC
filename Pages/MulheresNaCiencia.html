@@ -1,0 +1,743 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="no-js">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script>document.documentElement.classList.remove('no-js');</script>
+    <title>Mulheres Brasileiras na Ciência - StarCosmiC</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600&family=Inter:wght@200;300;400;500;600;800&family=Crimson+Text:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+
+    <!-- Favicon (mesmo padrão da homepage) -->
+    <link rel="icon" type="image/x-icon" href="../Images/Favicon/favicon.ico">
+    <link rel="icon" type="image/png" sizes="96x96" href="../Images/Favicon/favicon-96x96.png">
+    <link rel="icon" type="image/svg+xml" href="../Images/Favicon/favicon.svg">
+    <link rel="apple-touch-icon" sizes="180x180" href="../Images/Favicon/apple-touch-icon.png">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --bg-primary: #051928;
+            --bg-card: #08263C;
+            --bg-light: #0d3a5c;
+            --text-primary: #FFFFFF;
+            --text-muted: rgba(255, 255, 255, 0.6);
+            --accent-gold: #d4af37;
+            --accent-blue: #4a90e2;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg-primary);
+            color: var(--text-primary);
+            line-height: 1.7;
+            overflow-x: hidden;
+        }
+
+        /* Background Effects */
+        .cosmic-bg {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 0;
+            background:
+                radial-gradient(ellipse at top, rgba(74, 144, 226, 0.1) 0%, transparent 50%),
+                radial-gradient(ellipse at bottom right, rgba(212, 175, 55, 0.05) 0%, transparent 40%);
+        }
+
+        .stars {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 0;
+            background-image:
+                radial-gradient(2px 2px at 20px 30px, rgba(255,255,255,0.8), transparent),
+                radial-gradient(2px 2px at 40px 70px, rgba(255,255,255,0.6), transparent),
+                radial-gradient(1px 1px at 90px 40px, rgba(255,255,255,0.9), transparent),
+                radial-gradient(2px 2px at 130px 80px, rgba(255,255,255,0.5), transparent),
+                radial-gradient(1px 1px at 160px 120px, rgba(255,255,255,0.7), transparent);
+            background-repeat: repeat;
+            background-size: 200px 200px;
+            opacity: 0.4;
+            animation: twinkle 8s ease-in-out infinite;
+        }
+
+        @keyframes twinkle {
+            0%, 100% { opacity: 0.4; }
+            50% { opacity: 0.6; }
+        }
+
+        /* Header */
+        header {
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            background: rgba(5, 25, 40, 0.98);
+            backdrop-filter: blur(20px);
+            border-bottom: 1px solid rgba(255,255,255,0.1);
+            padding: 12px 0;
+            transition: box-shadow 0.3s ease;
+        }
+
+        .header-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            text-decoration: none;
+            flex-shrink: 0;
+        }
+
+        .logo-icon {
+            width: 200px;
+            height: 47px;
+            border-radius: 10px;
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border: 2px solid rgba(255,255,255,0.2);
+            position: relative;
+        }
+
+        .logo-icon img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+            position: absolute;
+            top: 0;
+            left: 0;
+            transition: opacity 0.3s ease;
+        }
+
+        .logo-desktop {
+            opacity: 1;
+            z-index: 2;
+        }
+        .logo-mobile {
+            opacity: 0;
+            z-index: 1;
+        }
+
+        @media (max-width: 768px) {
+            .logo-icon {
+                width: 47px;
+                height: 47px;
+            }
+
+            .logo-desktop {
+                opacity: 0;
+            }
+            .logo-mobile {
+                opacity: 1;
+            }
+        }
+
+        .back-btn {
+            color: rgba(255,255,255,0.7);
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            font-size: 13px;
+            transition: all 0.3s;
+            padding: 6px 12px;
+            border-radius: 6px;
+            border: 1px solid rgba(255,255,255,0.1);
+        }
+
+        .back-btn:hover {
+            color: white;
+            background: rgba(255,255,255,0.05);
+            border-color: rgba(255,255,255,0.3);
+        }
+
+        /* Main Content */
+        main {
+            position: relative;
+            z-index: 1;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        /* Page Header */
+        .page-header {
+            text-align: center;
+            margin-bottom: 40px;
+            padding-bottom: 30px;
+            border-bottom: 1px solid rgba(255,255,255,0.1);
+        }
+
+        .page-label {
+            display: inline-block;
+            padding: 4px 14px;
+            background: rgba(212, 175, 55, 0.1);
+            border: 1px solid rgba(212, 175, 55, 0.3);
+            color: var(--accent-gold);
+            font-size: 10px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 15px;
+            border-radius: 20px;
+        }
+
+        h1 {
+            font-family: 'Cinzel', serif;
+            font-size: 36px;
+            font-weight: 600;
+            line-height: 1.2;
+            margin-bottom: 12px;
+            background: linear-gradient(to right, #fff, #d4af37);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .page-subtitle {
+            font-size: 16px;
+            color: var(--text-muted);
+            font-weight: 300;
+            max-width: 640px;
+            margin: 0 auto;
+            line-height: 1.6;
+        }
+
+        /* HERO ESPECIAL - Bloco de destaque */
+        .hero-especial {
+            background: rgba(8, 38, 60, 0.5);
+            border: 1px solid rgba(212, 175, 55, 0.25);
+            border-radius: 16px;
+            padding: 35px 40px;
+            margin-bottom: 50px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero-especial::before {
+            content: '✦';
+            position: absolute;
+            top: -20px;
+            right: 20px;
+            font-size: 120px;
+            color: rgba(212, 175, 55, 0.08);
+            font-family: serif;
+        }
+
+        .hero-especial h2 {
+            font-family: 'Cinzel', serif;
+            font-size: 22px;
+            color: var(--accent-gold);
+            margin-bottom: 15px;
+            font-weight: 600;
+        }
+
+        .hero-especial p {
+            font-family: 'Crimson Text', serif;
+            font-size: 17px;
+            line-height: 1.8;
+            color: rgba(255,255,255,0.85);
+            max-width: 900px;
+            margin-bottom: 12px;
+        }
+
+        .hero-especial strong {
+            color: white;
+            font-weight: 600;
+        }
+
+        .hero-data {
+            display: inline-block;
+            margin-top: 10px;
+            padding: 10px 18px;
+            background: rgba(212, 175, 55, 0.1);
+            border-left: 3px solid var(--accent-gold);
+            border-radius: 4px;
+            font-size: 14px;
+            color: rgba(255,255,255,0.9);
+        }
+
+        /* Scientists Grid */
+        .scientists-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+            margin-bottom: 50px;
+        }
+
+        /* Scientist Card */
+        .scientist-card {
+            background: rgba(8, 38, 60, 0.6);
+            border: 1px solid rgba(255,255,255,0.1);
+            border-radius: 16px;
+            overflow: hidden;
+            transition: all 0.4s ease;
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            user-select: none;
+            -webkit-user-select: none;
+        }
+
+        .scientist-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 3px;
+            background: linear-gradient(to right, var(--accent-gold), transparent);
+            transform: scaleX(0);
+            transition: transform 0.4s;
+            z-index: 2;
+        }
+
+        .scientist-card:hover {
+            transform: translateY(-8px);
+            border-color: rgba(212, 175, 55, 0.3);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+        }
+
+        .scientist-card:hover::before {
+            transform: scaleX(1);
+        }
+
+        .card-image {
+            width: 100%;
+            height: 280px;
+            object-fit: cover;
+            object-position: center 20%;
+            border-bottom: 1px solid rgba(255,255,255,0.1);
+            transition: transform 0.4s ease;
+            display: block;
+        }
+
+        .scientist-card:hover .card-image {
+            transform: scale(1.05);
+        }
+
+        .card-content {
+            padding: 25px;
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .card-era {
+            font-size: 10px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: var(--accent-gold);
+            margin-bottom: 8px;
+        }
+
+        .card-name {
+            font-family: 'Cinzel', serif;
+            font-size: 22px;
+            font-weight: 600;
+            color: white;
+            margin-bottom: 8px;
+            line-height: 1.2;
+        }
+
+        .card-subtitle {
+            font-size: 13px;
+            color: var(--text-muted);
+            font-style: italic;
+            margin-bottom: 15px;
+            line-height: 1.4;
+        }
+
+        .card-description {
+            font-family: 'Crimson Text', serif;
+            font-size: 15px;
+            line-height: 1.6;
+            color: rgba(255,255,255,0.8);
+            margin-bottom: 20px;
+            flex: 1;
+        }
+
+        .card-stats {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 10px;
+            padding-top: 15px;
+            border-top: 1px solid rgba(255,255,255,0.1);
+        }
+
+        .card-stat {
+            text-align: center;
+        }
+
+        .card-stat-label {
+            font-size: 9px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: var(--text-muted);
+            margin-bottom: 3px;
+        }
+
+        .card-stat-value {
+            font-size: 12px;
+            font-weight: 600;
+            color: white;
+        }
+
+        /* Seção "Continua..." */
+        .next-steps {
+            text-align: center;
+            padding: 30px;
+            border: 1px dashed rgba(255,255,255,0.2);
+            border-radius: 16px;
+            color: var(--text-muted);
+            font-size: 14px;
+        }
+
+        .next-steps a {
+            color: var(--accent-gold);
+            text-decoration: none;
+            border-bottom: 1px solid rgba(212, 175, 55, 0.4);
+            transition: all 0.3s;
+        }
+
+        .next-steps a:hover {
+            color: white;
+            border-color: white;
+        }
+
+        /* Footer */
+        footer {
+            background: linear-gradient(to top, #020d14, transparent);
+            border-top: 1px solid rgba(255,255,255,0.1);
+            padding: 30px 20px;
+            text-align: center;
+            position: relative;
+            z-index: 1;
+        }
+
+        .footer-text {
+            font-size: 13px;
+            color: var(--text-muted);
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 28px;
+            }
+
+            .hero-especial {
+                padding: 25px 20px;
+            }
+
+            .hero-especial h2 {
+                font-size: 19px;
+            }
+
+            .scientists-grid {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+
+            .card-image {
+                height: 240px;
+            }
+        }
+
+        /* Scroll Animations — só esconde quando o JS está ativo
+           (fallback: sem script, o conteúdo já aparece visível) */
+        .js .fade-up {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: all 0.6s ease;
+        }
+
+        .fade-up.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+<base target="_blank">
+</head>
+<body>
+    <div class="cosmic-bg"></div>
+    <div class="stars"></div>
+
+    <header>
+        <div class="header-container">
+            <a href="../index.html" class="logo">
+                <div class="logo-icon">
+                    <img src="../Images/Logo-StarCosmiC.png" alt="StarCosmiC" class="logo-desktop">
+                    <img src="../Images/LogoMobile.png" alt="StarCosmiC" class="logo-mobile">
+                </div>
+            </a>
+            <a href="../index.html" class="back-btn">
+                ← Voltar
+            </a>
+        </div>
+    </header>
+
+    <main>
+        <div class="page-header">
+            <span class="page-label">Especial StarCosmiC</span>
+            <h1>Mulheres Brasileiras na Ciência Global</h1>
+            <p class="page-subtitle">
+                Seis trajetórias que provam que a ciência brasileira também é feita por mulheres — e que o mundo inteiro reconhece isso
+            </p>
+        </div>
+
+        <div class="hero-especial fade-up">
+            <h2>Por que este especial existe?</h2>
+            <p>
+                Por muito tempo, a história da ciência foi contada como se as mulheres não estivessem lá. Mas elas sempre estiveram:
+                em laboratórios, no campo, nas universidades e nas fronteiras do conhecimento — muitas vezes sem crédito, sem espaço
+                e sem as oportunidades que os colegas homens tinham. Este especial celebra brasileiras que não apenas fizeram ciência
+                de excelência, mas mudaram suas áreas e projetaram o nome do Brasil no cenário mundial.
+            </p>
+            <p>
+                Da fixação biológica de nitrogênio que transformou a agricultura tropical ao sequenciamento do genoma do coronavírus
+                em tempo recorde, estas seis cientistas mostram que <strong>talento não tem gênero</strong> — e que o futuro da ciência
+                brasileira passa por mais mulheres na pesquisa, na liderança e na divulgação.
+            </p>
+            <span class="hero-data">🗓 11 de fevereiro — Dia Internacional das Mulheres e Meninas na Ciência (ONU/UNESCO)</span>
+        </div>
+
+        <div class="scientists-grid" id="scientistsGrid">
+
+            <!-- Johanna Döbereiner -->
+            <article class="scientist-card fade-up" data-id="dobereiner" data-name="Johanna Döbereiner">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/b/b0/Johanna-D%C3%B6bereiner.jpg" alt="Johanna Döbereiner" class="card-image">
+                <div class="card-content">
+                    <div class="card-era">1924 – 2000</div>
+                    <h2 class="card-name">Johanna Döbereiner</h2>
+                    <p class="card-subtitle">"A agrônoma que ensinou o campo brasileiro a produzir o próprio nitrogênio"</p>
+                    <p class="card-description">
+                        Nascida na Tchecoslováquia e naturalizada brasileira, revolucionou a agricultura tropical ao descobrir como
+                        bactérias do gênero Azospirillum fixam nitrogênio no solo. Sua pesquisa na Embrapa tornou o Brasil referência
+                        mundial em fertilidade biológica e abriu caminho para uma agricultura mais barata e sustentável.
+                    </p>
+                    <div class="card-stats">
+                        <div class="card-stat">
+                            <div class="card-stat-label">Nascimento</div>
+                            <div class="card-stat-value">1924</div>
+                        </div>
+                        <div class="card-stat">
+                            <div class="card-stat-label">Área</div>
+                            <div class="card-stat-value">Agronomia</div>
+                        </div>
+                        <div class="card-stat">
+                            <div class="card-stat-label">Marca</div>
+                            <div class="card-stat-value">Fixação de N₂</div>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Lélia Gonzalez -->
+            <article class="scientist-card fade-up" data-id="lelia" data-name="Lélia Gonzalez">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/4/44/L%C3%A9lia_Gonzalez_by_Cezar_Loureiro.jpg" alt="Lélia Gonzalez" class="card-image">
+                <div class="card-content">
+                    <div class="card-era">1935 – 1994</div>
+                    <h2 class="card-name">Lélia Gonzalez</h2>
+                    <p class="card-subtitle">"A intelectual que colocou raça e gênero no centro da ciência brasileira"</p>
+                    <p class="card-description">
+                        Antropóloga, historiadora e filósofa, foi pioneira nos estudos sobre mulheres negras no Brasil e criadora do
+                        conceito de "Amefricanidade". Ativista dos direitos humanos, deixou uma obra que atravessa fronteiras e segue
+                        influenciando o pensamento social, acadêmico e político em todo o mundo.
+                    </p>
+                    <div class="card-stats">
+                        <div class="card-stat">
+                            <div class="card-stat-label">Nascimento</div>
+                            <div class="card-stat-value">1935</div>
+                        </div>
+                        <div class="card-stat">
+                            <div class="card-stat-label">Área</div>
+                            <div class="card-stat-value">Antropologia</div>
+                        </div>
+                        <div class="card-stat">
+                            <div class="card-stat-label">Marca</div>
+                            <div class="card-stat-value">Amefricanidade</div>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Sônia Guimarães -->
+            <article class="scientist-card fade-up" data-id="sonia" data-name="Sônia Guimarães">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/6/68/Prof_Sonia_Guimar%C3%A3es_%28cropped%29.jpg" alt="Sônia Guimarães" class="card-image">
+                <div class="card-content">
+                    <div class="card-era">1957 –</div>
+                    <h2 class="card-name">Sônia Guimarães</h2>
+                    <p class="card-subtitle">"A física que abriu caminho no coração do ITA"</p>
+                    <p class="card-description">
+                        Primeira mulher negra a conquistar o doutorado e a cadeira de professora titular no Instituto Tecnológico de
+                        Aeronáutica, dedica-se à pesquisa de materiais semicondutores. É referência internacional na formação de novas
+                        gerações de físicas e físicos negros.
+                    </p>
+                    <div class="card-stats">
+                        <div class="card-stat">
+                            <div class="card-stat-label">Nascimento</div>
+                            <div class="card-stat-value">1957</div>
+                        </div>
+                        <div class="card-stat">
+                            <div class="card-stat-label">Área</div>
+                            <div class="card-stat-value">Física</div>
+                        </div>
+                        <div class="card-stat">
+                            <div class="card-stat-label">Marca</div>
+                            <div class="card-stat-value">Semicondutores</div>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Suzana Herculano-Houzel -->
+            <article class="scientist-card fade-up" data-id="suzana" data-name="Suzana Herculano-Houzel">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/f/ff/Suzana_Herculano-Houzel_no_Fronteiras_do_Pensamento_Porto_Alegre_2015_%2821194870393%29.jpg" alt="Suzana Herculano-Houzel" class="card-image">
+                <div class="card-content">
+                    <div class="card-era">1966 –</div>
+                    <h2 class="card-name">Suzana Herculano-Houzel</h2>
+                    <p class="card-subtitle">"A neurocientista que contou os neurônios do cérebro humano"</p>
+                    <p class="card-description">
+                        Criadora do método do fracionador isotrópico, mostrou que o cérebro humano tem cerca de 86 bilhões de neurônios.
+                        Doutora nos Estados Unidos, dividiu-se entre a UFRJ e a Universidade Vanderbilt e tornou a neurociência
+                        acessível ao grande público com seus livros.
+                    </p>
+                    <div class="card-stats">
+                        <div class="card-stat">
+                            <div class="card-stat-label">Nascimento</div>
+                            <div class="card-stat-value">1966</div>
+                        </div>
+                        <div class="card-stat">
+                            <div class="card-stat-label">Área</div>
+                            <div class="card-stat-value">Neurociência</div>
+                        </div>
+                        <div class="card-stat">
+                            <div class="card-stat-label">Marca</div>
+                            <div class="card-stat-value">86 bi de neurônios</div>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Margareth Dalcolmo -->
+            <article class="scientist-card fade-up" data-id="margareth" data-name="Margareth Dalcolmo">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/3/3c/Margareth_Dalcolmo_-_Sess%C3%A3o_Especial_-_125_anos_Fiocruz_%2854790964222%29_%28cropped%29.jpg" alt="Margareth Dalcolmo" class="card-image">
+                <div class="card-content">
+                    <div class="card-era">Fiocruz</div>
+                    <h2 class="card-name">Margareth Dalcolmo</h2>
+                    <p class="card-subtitle">"A médica que dedica a vida à luta contra a tuberculose"</p>
+                    <p class="card-description">
+                        Pneumologista e pesquisadora titular da Fundação Oswaldo Cruz, é referência mundial no estudo da tuberculose
+                        e das doenças respiratórias. Liderou pesquisas essenciais em saúde pública e tornou-se uma das vozes mais
+                        respeitadas da ciência brasileira.
+                    </p>
+                    <div class="card-stats">
+                        <div class="card-stat">
+                            <div class="card-stat-label">Instituição</div>
+                            <div class="card-stat-value">Fiocruz</div>
+                        </div>
+                        <div class="card-stat">
+                            <div class="card-stat-label">Área</div>
+                            <div class="card-stat-value">Pneumologia</div>
+                        </div>
+                        <div class="card-stat">
+                            <div class="card-stat-label">Marca</div>
+                            <div class="card-stat-value">Tuberculose</div>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Jaqueline Goes de Jesus -->
+            <article class="scientist-card fade-up" data-id="jaqueline" data-name="Jaqueline Goes de Jesus">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/d/d3/Jaqueline_Goes_-_Pr%C3%AAmio_Mulheres_na_Ci%C3%AAncia.jpg" alt="Jaqueline Goes de Jesus" class="card-image">
+                <div class="card-content">
+                    <div class="card-era">1989 –</div>
+                    <h2 class="card-name">Jaqueline Goes de Jesus</h2>
+                    <p class="card-subtitle">"A geneticista que decifrou o coronavírus em 48 horas"</p>
+                    <p class="card-description">
+                        Baiana de Ituberá, liderou a equipe que sequenciou o primeiro genoma do SARS-CoV-2 no Brasil, apenas dois dias
+                        após o primeiro caso confirmado. Doutora pela USP, tornou-se símbolo da nova geração de cientistas
+                        brasileiras no mundo.
+                    </p>
+                    <div class="card-stats">
+                        <div class="card-stat">
+                            <div class="card-stat-label">Nascimento</div>
+                            <div class="card-stat-value">1989</div>
+                        </div>
+                        <div class="card-stat">
+                            <div class="card-stat-label">Área</div>
+                            <div class="card-stat-value">Genética</div>
+                        </div>
+                        <div class="card-stat">
+                            <div class="card-stat-label">Marca</div>
+                            <div class="card-stat-value">Genoma SARS-CoV-2</div>
+                        </div>
+                    </div>
+                </div>
+            </article>
+        </div>
+
+        <div class="next-steps fade-up">
+            Este especial cresce a cada dia. Quer sugerir uma cientista brasileira para os próximos cards?
+            Entre em contato pelo <a href="../Pages/Sobre.html">nosso canal</a> — e conheça também a
+            <a href="Cientistas.html">galeria completa de cientistas</a> do StarCosmiC.
+        </div>
+    </main>
+
+    <footer>
+        <p class="footer-text">StarCosmiC © 2026 - Além do Planeta Terra</p>
+    </footer>
+
+    <script>
+        // Animação de entrada ao rolar
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.fade-up').forEach(el => {
+            observer.observe(el);
+        });
+
+        // Efeito de brilho no header ao rolar
+        window.addEventListener('scroll', () => {
+            const header = document.querySelector('header');
+            if (window.pageYOffset > 100) {
+                header.style.boxShadow = '0 4px 30px rgba(0,100,255,0.1)';
+            } else {
+                header.style.boxShadow = 'none';
+            }
+        });
+    </script>
+</body>
+</html>
