@@ -131,7 +131,7 @@
             justify-content: center;
             font-weight: bold;
             cursor: pointer;
-            border: 2px solid rgba(255,255,255,0.2);
+            border: 2px solid rgba(103, 67, 67, 0.2);
             transition: transform 0.3s ease;
         }
 
@@ -144,7 +144,10 @@
             justify-content: center;
         }
 
+
         .nav-btn {
+            width: 100px;
+            display: inline-block;
             background: var(--bg-card);
             border: 1px solid rgba(0,0,0,0.5);
             color: white;
@@ -156,7 +159,7 @@
             transition: all 0.3s ease;
             text-transform: capitalize;
             white-space: nowrap;
-        }
+        }   
 
         .nav-btn:hover {
             background: #0d3a5c;
@@ -844,3 +847,10 @@
         display: none !important; /* Sempre escondido no desktop */
     }
 }
+
+@media screen and (max-width: 768px) {
+    #mainNav {
+        justify-content: center !important;
+    }
+}
+
